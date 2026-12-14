@@ -1,0 +1,117 @@
+============================================================
+TWO-SUGAR PIPELINE (glucose + xylose)
+============================================================
+
+Building aerobic model...
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+  status=optimal, growth=19.8546
+Loading aerobic designs...
+  3233 designs -> 482 unique
+
+Building anaerobic model...
+  status=optimal, growth=10.6661
+Loading anaerobic designs...
+  164 designs -> 82 unique
+
+============================================================
+STEP 1: TWO-INPUT AND GATE
+============================================================
+
+  aerobic...
+Loading base model...
+Setting up aerobic conditions...
+Setting up anaerobic conditions...
+Aerobic model — status: optimal, growth: 21.9820
+Anaerobic model — status: optimal, growth: 11.8022
+Model setup complete.
+Aerobic: results/and_gate_aerobic.csv already exists, skipping.
+Anaerobic: results/and_gate_anaerobic.csv already exists, skipping.
+
+Done.
+    1/482    101/482    201/482    301/482    401/482    482/482
+  aerobic: 482/482 pass (100.0%)  -> results_xi_only/and_gate_aerobic.csv
+
+  anaerobic...
+    1/82    82/82
+  anaerobic: 80/82 pass (97.6%)  -> results_xi_only/and_gate_anaerobic.csv
+
+============================================================
+STEP 2: LEXICOGRAPHIC MINIMIZATION (2 sugars)
+============================================================
+Aerobic: results already exist, skipping.
+Anaerobic: results already exist, skipping.
+
+Done.
+
+  aerobic...
+  1/482/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+  101/482/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+  201/482/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+  301/482/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/util/solver.py:554: UserWarning: Solver status is 'infeasible'.
+  warn(f"Solver status is '{status}'.", UserWarning)
+  401/482  482/482
+  Saved: results_xi_only/lex_summary_aerobic.csv
+  Saved: results_xi_only/lex_details_aerobic.csv
+
+  Top 5 (aerobic) by balance score:
+ design_index  n_kis  n_kos  balance_score_min
+           13      0      5           0.476477
+           24      0      4           0.442166
+           23      0      4           0.442166
+           34      0      7           0.442166
+           29      0      4           0.442166
+
+  anaerobic...
+  1/82  82/82
+  Saved: results_xi_only/lex_summary_anaerobic.csv
+  Saved: results_xi_only/lex_details_anaerobic.csv
+
+  Top 5 (anaerobic) by balance score:
+ design_index  n_kis  n_kos  balance_score_min
+           47      0      9           0.456796
+           56      0     10           0.456796
+            7      0      5           0.439136
+           20      0     12           0.439039
+           53      0     28           0.436845
+
+============================================================
+STEP 3: PLOTS
+============================================================
+
+  Plot 1: distribution — aerobic
+/Users/ingridper/Documents/sugars_project/CatEnumeration/ingrid/co_consumption/clean/plots.py:228: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+  Saved: results_xi_only/figures/distribution_aerobic.png
+  Plot 2: KO frequency — aerobic
+/Users/ingridper/Documents/sugars_project/CatEnumeration/ingrid/co_consumption/clean/plots.py:265: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+  Saved: results_xi_only/figures/ko_frequency_aerobic.png
+
+  Plot 1: distribution — anaerobic
+/Users/ingridper/Documents/sugars_project/CatEnumeration/ingrid/co_consumption/clean/plots.py:228: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+  Saved: results_xi_only/figures/distribution_anaerobic.png
+  Plot 2: KO frequency — anaerobic
+/Users/ingridper/Documents/sugars_project/CatEnumeration/ingrid/co_consumption/clean/plots.py:265: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+  Saved: results_xi_only/figures/ko_frequency_anaerobic.png
+
+  Plot 3: KI usage (both conditions)
+  Saved: results_xi_only/figures/ki_usage_2sugar.png
+
+  (skipped sugar-dominant-module plot — needs Remeijer inputs, not generated for the two-sugar runs)
+
+============================================================
+TWO-SUGAR PIPELINE COMPLETE
+============================================================

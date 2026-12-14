@@ -1,0 +1,882 @@
+============================================================
+XI-ONLY RUN — AEROBIC
+============================================================
+Set parameter Username
+11:03:08 INFO Set parameter Username
+Set parameter LicenseID to value 2877269
+11:03:08 INFO Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+11:03:08 INFO Academic license - for non-commercial use only - expires 2027-10-22
+aerobic model — status: optimal, growth: 19.8546
+KI candidates: ['XYLI1']
+GNDA in model: False
+11:03:09 INFO Preparing strain design computation.
+11:03:09 INFO   Using random seed 37882
+11:03:09 INFO   Using gurobi for solving LPs during preprocessing.
+11:03:12 INFO Compressing Network (4131 reactions).
+11:03:12 INFO   Removing blocked reactions.
+/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/cobra/core/group.py:147: UserWarning: need to pass in a list
+  warn("need to pass in a list")
+11:03:12 INFO   Converting coefficients to rationals.
+11:03:12 INFO   Compression 1: Lumping parallel reactions.
+11:03:24 INFO   Compression 1: Lumping coupled reactions.
+11:03:48 INFO   Reduced to 2161 reactions.
+11:03:48 INFO   Compression 2: Lumping parallel reactions.
+11:03:50 INFO   Compression complete (1 cycles).
+11:03:50 INFO   Compressed to 2161 reactions.
+11:03:50 INFO   FVA to identify blocked reactions and irreversibilities.
+11:04:06 INFO   FVA(s) to identify essential reactions.
+11:04:20 INFO Preprocessing GPR rules (1162 genes, 1673 gpr rules).
+11:04:20 INFO   Simplified to 556 genes and 1327 gpr rules.
+11:04:20 INFO   Extending metabolic network with gpr associations.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_g_YPL271W_and_g_YPR020W,
+generated from reaction or metabolite:
+ AND combination
+was therefore trimmed to:
+ g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_g_YPL271W_and_g_YPR0.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R_g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_2af626cee515fac5a90b,
+generated from reaction or metabolite:
+ AND combination
+was therefore trimmed to:
+ R_g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_2af626cee515fac5a9.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C_and_g_YGL191W_and_g_YHR051W_and_g_YIL111W_and_g_YLR038C_and_g_YLR395C_and_g_YMR256C_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C_and_g_YGL191W_and_g_YHR051W_and_g_YLR038C_and_g_YLR395C_and_g_YMR256C_and_g_YNL052W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YGL187C_and_g_YGL191W_and_g_YHR051W_and_g_YIL111W_and_g_YJR048W_and_g_YLR038C_and_g_YLR395C_and_g_YMR256C_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YGL187C_and_g_YGL191W_and_g_YHR051W_and_g_YJR048W_and_g_YLR038C_and_g_YLR395C_and_g_YMR256C_and_g_YNL052W,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C_and_g_YGL191W_and_g_Y.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R0_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d026,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R0_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R1_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d026,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R1_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R2_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d026,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R2_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R3_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d026,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R3_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R4_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d026,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R4_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W_or_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YEL039C_and_g_YGL187C__60c462128bd10fa8d.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YJR048W_and_g_YOR065W_and_g_YPR191W,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YFR033C_and_g_YGR183C.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R0_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g__00f55f17cb719ab506ea,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R0_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g__00f55f17cb719ab50.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R1_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g__00f55f17cb719ab506ea,
+generated from reaction or metabolite:
+ OR combination
+was therefore trimmed to:
+ R1_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g_YEL039C_and_g_YFR033C_and_g_YGR183C_and_g_YHR001W-A_and_g_YJL166W_and_g_YOR065W_and_g_YPR191W_or_g_Q0105_and_g_YBL045C_and_g_YDR529C_and_g_YEL024W_and_g__00f55f17cb719ab50.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:04:21 INFO Compressing after GPR extension (3534 reactions).
+11:04:21 INFO   Removing blocked reactions.
+11:04:21 INFO   Converting coefficients to rationals.
+11:04:21 INFO   Compression 1: Lumping parallel reactions.
+11:04:22 INFO   Reduced to 3121 reactions.
+11:04:29 INFO   Compression 1: Lumping coupled reactions.
+11:04:50 INFO   Reduced to 2576 reactions.
+11:04:50 INFO   Compression 2: Lumping parallel reactions.
+11:04:50 INFO   Reduced to 2505 reactions.
+11:04:53 INFO   Compression 2: Lumping coupled reactions.
+11:05:07 INFO   Reduced to 2472 reactions.
+11:05:07 INFO   Compression 3: Lumping parallel reactions.
+11:05:10 INFO   Compression complete (2 cycles).
+11:05:10 INFO   FVA(s) in compressed model to identify essential reactions.
+11:05:27 INFO Finished preprocessing:
+11:05:27 INFO   Model size: 2472 reactions, 969 metabolites
+11:05:27 INFO   335 targetable reactions
+11:05:27 WARNING Removing reaction bounds >= 1000.
+11:05:27 INFO Constructing strain design MILP for solver: gurobi.
+/opt/homebrew/Caskroom/miniforge/base/envs/co_consumption/lib/python3.11/site-packages/scipy/sparse/_construct.py:543: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+Note: In Python 3.11, this warning can be generated by a call of scipy.sparse.diags(), but the code indicated in the warning message will refer to an internal call of scipy.sparse.diags_array(). If that happens, check your code for the use of diags().
+  A = diags_array(diagonals, offsets=offsets, shape=shape, dtype=dtype)
+11:07:47 INFO   Bounding MILP.
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+11:11:22 INFO   Trimmed z-variables: 2472 -> 335 (2137 non-knockable removed)
+11:11:22 INFO Finding (also non-optimal) strain designs ...
+11:11:22 INFO Searching in full search space (seed 1/5: 7281).
+11:11:22 INFO Backend seed set to 7281
+11:11:22 INFO Searching in full search space.
+11:11:26 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:11:26 INFO Strain design with cost 3.0: {'G_YKL060C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:11:27 INFO Searching in full search space.
+11:11:31 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:11:32 INFO Strain design with cost 3.0: {'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:11:32 INFO Strain design with cost 4.0: {'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YGL187C*G_YGL191W*G_YHR051W*G_YLR038C*G_YLR395C*G_YMR256C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:11:32 INFO Searching in full search space.
+11:11:35 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:11:36 INFO Strain design with cost 2.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'G_YBR196C': np.int64(-1)}
+11:11:36 INFO Searching in full search space.
+11:11:40 INFO Minimizing number of interventions in subspace with 25 possible targets.
+11:11:41 INFO Strain design with cost 5.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:11:41 INFO Searching in full search space.
+11:11:47 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:11:48 INFO Strain design with cost 7.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:11:48 INFO Strain design with cost 7.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'SUCOASm*G_YGR244C*G_YOR142W*R_g_YGR244C_and_g_YOR142W': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:11:49 INFO Searching in full search space.
+11:12:03 INFO Minimizing number of interventions in subspace with 35 possible targets.
+11:12:04 INFO Strain design with cost 3.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:04 INFO Searching in full search space.
+11:12:19 INFO Minimizing number of interventions in subspace with 33 possible targets.
+11:12:19 INFO Strain design with cost 6.0: {'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1)}
+11:12:20 INFO Searching in full search space.
+11:12:24 INFO Minimizing number of interventions in subspace with 41 possible targets.
+11:12:25 INFO Strain design with cost 5.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1)}
+11:12:26 INFO Strain design with cost 7.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:26 INFO Strain design with cost 8.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:27 INFO Strain design with cost 8.0: {'CSp*G_YCR005C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:28 INFO Strain design with cost 8.0: {'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:28 INFO Strain design with cost 8.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:29 INFO Strain design with cost 8.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:12:30 INFO Strain design with cost 11.0: {'CSp*G_YCR005C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:30 INFO Strain design with cost 11.0: {'CSp*G_YCR005C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:31 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:32 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:33 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:34 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:35 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:36 INFO Strain design with cost 11.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1)}
+11:12:37 INFO Searching in full search space.
+11:12:41 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:12:42 INFO Strain design with cost 5.0: {'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:12:43 INFO Searching in full search space.
+11:13:04 INFO Minimizing number of interventions in subspace with 46 possible targets.
+11:13:05 INFO Strain design with cost 4.0: {'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:13:05 INFO Searching in full search space.
+11:13:18 INFO Minimizing number of interventions in subspace with 43 possible targets.
+11:13:18 INFO Strain design with cost 3.0: {'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:13:19 INFO Searching in full search space.
+11:13:38 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:13:39 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:13:39 INFO Searching in full search space.
+11:13:43 INFO Minimizing number of interventions in subspace with 55 possible targets.
+11:13:44 INFO Strain design with cost 4.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1)}
+11:13:44 INFO Strain design with cost 4.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:13:45 INFO Searching in full search space.
+11:13:48 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:13:48 INFO Strain design with cost 5.0: {'PPCK*G_YKR097W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:13:49 INFO Strain design with cost 6.0: {'CSp*G_YCR005C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:13:49 INFO Searching in full search space.
+11:13:53 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:13:53 INFO Strain design with cost 4.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:13:54 INFO Searching in full search space.
+11:14:06 INFO Minimizing number of interventions in subspace with 38 possible targets.
+11:14:07 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:14:07 INFO Searching in full search space.
+11:14:14 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:14:15 INFO Strain design with cost 4.0: {'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YGL187C*G_YGL191W*G_YHR051W*G_YLR038C*G_YLR395C*G_YMR256C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:14:15 INFO Strain design with cost 6.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1)}
+11:14:16 INFO Searching in full search space.
+11:14:34 INFO Minimizing number of interventions in subspace with 41 possible targets.
+11:14:35 INFO Strain design with cost 4.0: {'PGCD*PSP_L*PSERT*G_YGR208W*G_YOR184W*R_g_YER081W_or_g_YIL074C_and_g_YGR208W_and_g_YOR184W': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:14:35 INFO Searching in full search space.
+11:15:06 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:15:06 INFO Strain design with cost 3.0: {'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:15:07 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:15:07 INFO Strain design with cost 5.0: {'ICL*G_YER065C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:15:07 INFO Searching in full search space (seed 2/5: 30839).
+11:15:07 INFO Backend seed set to 30839
+11:15:07 INFO Searching in full search space.
+11:15:21 INFO Minimizing number of interventions in subspace with 26 possible targets.
+11:15:22 INFO Strain design with cost 4.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:15:22 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:15:23 INFO Searching in full search space.
+11:15:36 INFO Minimizing number of interventions in subspace with 40 possible targets.
+11:15:36 INFO Strain design with cost 9.0: {'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YPL061W': np.int64(-1), 'G_YPL028W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YNL065W': np.int64(-1)}
+11:15:37 INFO Searching in full search space.
+11:15:59 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:15:59 INFO Strain design with cost 4.0: {'23DI5ME1PHDERE*MTAP*MDRPD*MTRI*ADMDC*ALDD22x*POLYAO3*SPRMS*G_YEL038W*G_YJR024C*G_YLR017W*G_YLR146C*G_YMR009W*G_YMR020W*G_YOL052C*G_YPR118W...': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:16:00 INFO Strain design with cost 4.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:16:01 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:16:01 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:16:01 INFO Searching in full search space.
+11:16:23 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:16:24 INFO Strain design with cost 5.0: {'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YIL111W': np.int64(-1), 'G_YNL052W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:16:25 INFO Strain design with cost 5.0: {'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1)}
+11:16:25 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:16:26 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR284C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:16:27 INFO Searching in full search space.
+11:16:34 INFO Minimizing number of interventions in subspace with 44 possible targets.
+11:16:34 INFO Strain design with cost 5.0: {'G3PT*G_YER062C*R0_g_YER062C_or_g_YIL053W*G_YIL053W*R1_g_YER062C_or_g_YIL053W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:16:35 INFO Searching in full search space.
+11:16:38 INFO Minimizing number of interventions in subspace with 54 possible targets.
+11:16:39 INFO Strain design with cost 4.0: {'FBP*G_YLR377C': np.int64(-1), 'SBP*G_YKR043C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:16:39 INFO Strain design with cost 5.0: {'PGCD*PSP_L*PSERT*G_YGR208W*G_YOR184W*R_g_YER081W_or_g_YIL074C_and_g_YGR208W_and_g_YOR184W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1)}
+11:16:40 INFO Strain design with cost 6.0: {'G_YBR196C': np.int64(-1), 'G_YER081W*R0_g_YER081W_or_g_YIL074C*G_YIL074C*R1_g_YER081W_or_g_YIL074C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1)}
+11:16:40 INFO Searching in full search space.
+11:16:44 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:16:45 INFO Strain design with cost 5.0: {'G_YBR196C': np.int64(-1), 'G_YER081W*R0_g_YER081W_or_g_YIL074C*G_YIL074C*R1_g_YER081W_or_g_YIL074C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1)}
+11:16:45 INFO Searching in full search space.
+11:17:02 INFO Minimizing number of interventions in subspace with 32 possible targets.
+11:17:02 INFO Strain design with cost 4.0: {'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:17:03 INFO Searching in full search space.
+11:17:22 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:17:23 INFO Strain design with cost 4.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YKL060C': np.int64(-1), 'G_YKL029C': np.int64(-1)}
+11:17:23 INFO Searching in full search space.
+11:17:47 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:17:48 INFO Strain design with cost 6.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YJL045W': np.int64(-1)}
+11:17:48 INFO Searching in full search space.
+11:18:10 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:18:10 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:18:11 INFO Strain design with cost 5.0: {'FBP*G_YLR377C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:18:11 INFO Searching in full search space.
+11:18:19 INFO Minimizing number of interventions in subspace with 27 possible targets.
+11:18:19 INFO Strain design with cost 6.0: {'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YIL111W': np.int64(-1), 'G_YNL052W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:18:20 INFO Searching in full search space.
+11:18:23 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:18:24 INFO Strain design with cost 4.0: {'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:18:25 INFO Strain design with cost 6.0: {'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:18:26 INFO Searching in full search space.
+11:18:29 INFO Minimizing number of interventions in subspace with 54 possible targets.
+11:18:30 INFO Strain design with cost 4.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'G_YKL060C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:18:31 INFO Strain design with cost 6.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YKL060C': np.int64(-1), 'G_YJL045W': np.int64(-1), 'G_YKL148C*R_g_YDR178W_and_g_YKL141W_and_g_YKL148C_and_g_YLL041C...': np.int64(-1)}
+11:18:32 INFO Searching in full search space.
+11:18:38 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:18:39 INFO Strain design with cost 3.0: {'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:18:39 INFO Searching in full search space.
+11:18:44 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:18:44 INFO Strain design with cost 9.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YPR058W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:18:45 INFO Strain design with cost 9.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YAL044C*G_YDR019C*G_YMR189W': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:18:46 INFO Strain design with cost 9.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:18:46 INFO Searching in full search space.
+11:18:50 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:18:51 INFO Strain design with cost 5.0: {'PPCK*G_YKR097W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YPR058W': np.int64(-1)}
+11:18:51 INFO Searching in full search space.
+11:18:56 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:18:57 INFO Strain design with cost 6.0: {'G_YBR196C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:18:58 INFO Searching in full search space.
+11:19:02 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:19:02 INFO Strain design with cost 4.0: {'G_YEL039C': np.int64(-1), 'G_YJR048W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:19:02 INFO Searching in full search space.
+11:19:38 INFO Minimizing number of interventions in subspace with 38 possible targets.
+11:19:38 INFO Strain design with cost 6.0: {'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YLR174W': np.int64(-1)}
+11:19:39 INFO Searching in full search space.
+11:19:45 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:19:45 INFO Strain design with cost 5.0: {'AGTi*G_YFL030W': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:19:46 INFO Searching in full search space.
+11:20:00 INFO Minimizing number of interventions in subspace with 33 possible targets.
+11:20:01 INFO Strain design with cost 8.0: {'CSp*G_YCR005C': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:20:01 INFO Strain design with cost 8.0: {'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:20:02 INFO Strain design with cost 11.0: {'ADPT*G_YDR441C*R0_g_YDR441C_or_g_YML022W*G_YML022W*R1_g_YDR441C_or_g_YML022W': np.int64(-1), 'ADNK1*G_YJR105W': np.int64(-1), 'CATp*G_YDR256C': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:20:02 INFO Searching in full search space.
+11:20:23 INFO Minimizing number of interventions in subspace with 39 possible targets.
+11:20:24 INFO Strain design with cost 4.0: {'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:20:24 INFO Searching in full search space.
+11:20:32 INFO Minimizing number of interventions in subspace with 31 possible targets.
+11:20:33 INFO Strain design with cost 5.0: {'G_YBR196C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YER081W*R0_g_YER081W_or_g_YIL074C*G_YIL074C*R1_g_YER081W_or_g_YIL074C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:20:33 INFO Searching in full search space (seed 3/5: 31882).
+11:20:33 INFO Backend seed set to 31882
+11:20:33 INFO Searching in full search space.
+11:21:11 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:21:12 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:21:12 INFO Searching in full search space.
+11:21:16 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:21:17 INFO Strain design with cost 11.0: {'L_LACD2cm*G_YML054C': np.int64(-1), 'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'GLYOX*LGTHL*G_YDR272W*G_YML004C*R_g_YDR272W_and_g_YML004C': np.int64(-1), 'G_YBL015W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1), 'G_YDR533C*R0_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W*G_YMR322C*R1_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W*G_YOR391C*R2_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W...': np.int64(-1)}
+11:21:18 INFO Searching in full search space.
+11:22:09 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:22:10 INFO Strain design with cost 6.0: {'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:22:10 INFO Searching in full search space.
+11:22:15 INFO Minimizing number of interventions in subspace with 45 possible targets.
+11:22:16 INFO Strain design with cost 4.0: {'G_YEL039C': np.int64(-1), 'G_YJR048W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:22:16 INFO Searching in full search space.
+11:22:54 INFO Minimizing number of interventions in subspace with 46 possible targets.
+11:22:54 INFO Strain design with cost 9.0: {'AGTi*G_YFL030W': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:22:55 INFO Searching in full search space.
+11:23:12 INFO Minimizing number of interventions in subspace with 33 possible targets.
+11:23:13 INFO Strain design with cost 6.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'G_YKL120W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:23:13 INFO Searching in full search space.
+11:23:26 INFO Minimizing number of interventions in subspace with 29 possible targets.
+11:23:27 INFO Strain design with cost 7.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'G_YPR001W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YNR001C*R0_g_YNR001C_or_g_YPR001W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:23:27 INFO Searching in full search space.
+11:23:30 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:23:31 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:23:31 INFO Searching in full search space.
+11:23:39 INFO Minimizing number of interventions in subspace with 55 possible targets.
+11:23:40 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1)}
+11:23:40 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YIR031C*R0_g_YIR031C_or_g_YNL117W': np.int64(-1), 'G_YNL117W': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:23:41 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YIR031C*R0_g_YIR031C_or_g_YNL117W': np.int64(-1), 'G_YNL117W': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:23:41 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YAL044C*G_YDR019C*G_YMR189W': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YIR031C*R0_g_YIR031C_or_g_YNL117W': np.int64(-1), 'G_YNL117W': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:23:42 INFO Searching in full search space.
+11:23:54 INFO Minimizing number of interventions in subspace with 38 possible targets.
+11:23:55 INFO Strain design with cost 6.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1)}
+11:23:55 INFO Searching in full search space.
+11:24:43 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:24:43 INFO Strain design with cost 6.0: {'CSNATm*G_YOR100C': np.int64(-1), 'CSp*G_YCR005C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:24:44 INFO Searching in full search space.
+11:24:50 INFO Minimizing number of interventions in subspace with 54 possible targets.
+11:24:51 INFO Strain design with cost 5.0: {'G_YBR196C': np.int64(-1), 'G_YDL022W*R0_g_YDL022W_or_g_YOL059W': np.int64(-1), 'G_YOL059W': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:24:52 INFO Searching in full search space.
+11:24:54 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:24:55 INFO Strain design with cost 4.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:24:55 INFO Searching in full search space.
+11:25:12 INFO Minimizing number of interventions in subspace with 49 possible targets.
+11:25:13 INFO Strain design with cost 5.0: {'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YGL187C*G_YGL191W*G_YHR051W*G_YLR038C*G_YLR395C*G_YMR256C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:25:13 INFO Strain design with cost 6.0: {'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YIL111W': np.int64(-1), 'G_YNL052W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:25:14 INFO Searching in full search space.
+11:25:38 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:25:38 INFO Strain design with cost 6.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YIL160C*G_YKR009C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:25:39 INFO Strain design with cost 6.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:25:40 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:25:41 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:25:41 INFO Searching in full search space.
+11:26:31 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:26:32 INFO Strain design with cost 5.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:26:32 INFO Searching in full search space.
+11:27:06 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:27:06 INFO Strain design with cost 4.0: {'PGCD*PSP_L*PSERT*G_YGR208W*G_YOR184W*R_g_YER081W_or_g_YIL074C_and_g_YGR208W_and_g_YOR184W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1)}
+11:27:07 INFO Searching in full search space.
+11:27:10 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:27:11 INFO Strain design with cost 5.0: {'PPCK*G_YKR097W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:27:11 INFO Strain design with cost 5.0: {'PPCK*G_YKR097W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YAL044C*G_YDR019C*G_YMR189W': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:27:12 INFO Searching in full search space.
+11:27:59 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:27:59 INFO Strain design with cost 6.0: {'AGTi*G_YFL030W': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YNL065W': np.int64(-1)}
+11:28:00 INFO Searching in full search space.
+11:28:56 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:28:56 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:28:57 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:28:58 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:28:59 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:29:00 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:29:00 INFO Strain design with cost 10.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CAT*G_YGR088W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR348C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:29:01 INFO Searching in full search space.
+11:29:21 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:29:21 INFO Strain design with cost 9.0: {'AGTi*G_YFL030W': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:29:22 INFO Strain design with cost 12.0: {'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:29:23 INFO Strain design with cost 12.0: {'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:29:24 INFO Strain design with cost 12.0: {'G3PDm*G_YIL155C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:29:24 INFO Strain design with cost 12.0: {'G3PDm*G_YIL155C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:29:25 INFO Strain design with cost 13.0: {'AGTi*G_YFL030W': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR027C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:29:26 INFO Strain design with cost 13.0: {'AGTi*G_YFL030W': np.int64(-1), 'G3PDm*G_YIL155C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR027C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:29:26 INFO Searching in full search space (seed 4/5: 32060).
+11:29:26 INFO Backend seed set to 32060
+11:29:26 INFO Searching in full search space.
+11:29:30 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:29:30 INFO Strain design with cost 6.0: {'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YBR145W': np.int64(-1), 'G_YOL086C': np.int64(-1)}
+11:29:32 INFO Searching in full search space.
+11:29:35 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:29:35 INFO Strain design with cost 10.0: {'23DI5ME1PHDERE*MTAP*MDRPD*MTRI*ADMDC*ALDD22x*POLYAO3*SPRMS*G_YEL038W*G_YJR024C*G_YLR017W*G_YLR146C*G_YMR009W*G_YMR020W*G_YOL052C*G_YPR118W...': np.int64(-1), 'AGTi*G_YFL030W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR027C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YKL152C*R0_g_YKL152C_or_g_YOR283W*G_YOR283W*R1_g_YKL152C_or_g_YOR283W...': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR058C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:29:36 INFO Searching in full search space.
+11:30:03 INFO Minimizing number of interventions in subspace with 27 possible targets.
+11:30:04 INFO Strain design with cost 6.0: {'PYK*G_YAL038W*R0_g_YAL038W_or_g_YOR347C*G_YOR347C*R1_g_YAL038W_or_g_YOR347C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:30:04 INFO Searching in full search space.
+11:30:15 INFO Minimizing number of interventions in subspace with 52 possible targets.
+11:30:15 INFO Strain design with cost 7.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'CSNATm*G_YOR100C': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'G_YPR021C': np.int64(-1), 'G_YKL060C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YFL018C': np.int64(-1)}
+11:30:16 INFO Searching in full search space.
+11:30:21 INFO Minimizing number of interventions in subspace with 47 possible targets.
+11:30:22 INFO Strain design with cost 6.0: {'FDH*G_YOR388C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR209C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:22 INFO Strain design with cost 6.0: {'FDH*G_YOR388C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR209C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:23 INFO Strain design with cost 6.0: {'FDH*G_YOR388C': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:24 INFO Strain design with cost 6.0: {'FDH*G_YOR388C': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:24 INFO Searching in full search space.
+11:30:31 INFO Minimizing number of interventions in subspace with 39 possible targets.
+11:30:31 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YBL015W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR148C*G_YIL125W*R_g_YDR148C_and_g_YFL018C_and_g_YIL125W': np.int64(-1), 'G_YLR209C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:32 INFO Searching in full search space.
+11:30:36 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:30:37 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:37 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:30:38 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:30:39 INFO Strain design with cost 7.0: {'CSNATm*G_YOR100C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:30:39 INFO Searching in full search space.
+11:32:12 INFO Minimizing number of interventions in subspace with 46 possible targets.
+11:32:13 INFO Strain design with cost 10.0: {'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:32:14 INFO Strain design with cost 12.0: {'AGTi*G_YFL030W': np.int64(-1), 'G3PDm*G_YIL155C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'FUMREDFMN*G_YLR011W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR148C*G_YIL125W*R_g_YDR148C_and_g_YFL018C_and_g_YIL125W': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:32:15 INFO Strain design with cost 12.0: {'AGTi*G_YFL030W': np.int64(-1), 'G3PDm*G_YIL155C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'FUMREDFMN*G_YLR011W': np.int64(-1), 'SUCOASm*G_YGR244C*G_YOR142W*R_g_YGR244C_and_g_YOR142W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:32:17 INFO Searching in full search space.
+11:32:56 INFO Minimizing number of interventions in subspace with 49 possible targets.
+11:32:57 INFO Strain design with cost 11.0: {'23DI5ME1PHDERE*MTAP*MDRPD*MTRI*ADMDC*ALDD22x*POLYAO3*SPRMS*G_YEL038W*G_YJR024C*G_YLR017W*G_YLR146C*G_YMR009W*G_YMR020W*G_YOL052C*G_YPR118W...': np.int64(-1), 'ACPSm*PAPtm*G_YPL148C*G_YPR011C*R_g_YPL148C_and_g_YPR011C': np.int64(-1), 'FERCOXOXI*O2tm*G_Q0045*G_Q0250*G_Q0275*G_YDL067C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:32:57 INFO Searching in full search space.
+11:33:17 INFO Minimizing number of interventions in subspace with 44 possible targets.
+11:33:18 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YJL045W': np.int64(-1), 'G_YKL148C*R_g_YDR178W_and_g_YKL141W_and_g_YKL148C_and_g_YLL041C...': np.int64(-1)}
+11:33:19 INFO Strain design with cost 6.0: {'CSp*G_YCR005C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:19 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:20 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:21 INFO Strain design with cost 6.0: {'CSp*G_YCR005C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:22 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:22 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:23 INFO Strain design with cost 7.0: {'CATp*G_YDR256C': np.int64(-1), 'THIORDXp*TRDOXtp*TRDRDtp*G_YLR109W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:24 INFO Strain design with cost 7.0: {'CATp*G_YDR256C': np.int64(-1), 'THIORDXp*TRDOXtp*TRDRDtp*G_YLR109W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:24 INFO Strain design with cost 7.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:25 INFO Strain design with cost 7.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:26 INFO Strain design with cost 7.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:27 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:33:28 INFO Strain design with cost 7.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:28 INFO Strain design with cost 7.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YML042W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:33:29 INFO Strain design with cost 8.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CATp*G_YDR256C': np.int64(-1), 'THIORDXp*TRDOXtp*TRDRDtp*G_YLR109W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:30 INFO Strain design with cost 8.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:33:31 INFO Strain design with cost 8.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'CATp*G_YDR256C': np.int64(-1), 'THIORDXp*TRDOXtp*TRDRDtp*G_YLR109W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YER170W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:33:32 INFO Strain design with cost 8.0: {'CSNATr*G_YAR035W*R0_g_YAR035W_or_g_YER024W*G_YER024W*R1_g_YAR035W_or_g_YER024W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YBR041W': np.int64(-1)}
+11:33:33 INFO Searching in full search space.
+11:34:01 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:34:02 INFO Strain design with cost 6.0: {'ACPSm*PAPtm*G_YPL148C*G_YPR011C*R_g_YPL148C_and_g_YPR011C': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:34:02 INFO Strain design with cost 6.0: {'23DI5ME1PHDERE*MTAP*MDRPD*MTRI*ADMDC*ALDD22x*POLYAO3*SPRMS*G_YEL038W*G_YJR024C*G_YLR017W*G_YLR146C*G_YMR009W*G_YMR020W*G_YOL052C*G_YPR118W...': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:34:03 INFO Strain design with cost 7.0: {'ABTA*GLUDC*SSALy*G_YBR006W*G_YGR019W*G_YMR250W*R_g_YBR006W_and_g_YGR019W_and_g_YMR250W': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:34:04 INFO Strain design with cost 8.0: {'ABTA*GLUDC*SSALy*G_YBR006W*G_YGR019W*G_YMR250W*R_g_YBR006W_and_g_YGR019W_and_g_YMR250W': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:34:04 INFO Searching in full search space (seed 5/5: 58203).
+11:34:04 INFO Backend seed set to 58203
+11:34:04 INFO Searching in full search space.
+11:34:22 INFO Minimizing number of interventions in subspace with 46 possible targets.
+11:34:23 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:34:23 INFO Strain design with cost 6.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLR284C': np.int64(-1)}
+11:34:24 INFO Searching in full search space.
+11:34:29 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:34:30 INFO Strain design with cost 5.0: {'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YIL160C*G_YKR009C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:34:30 INFO Strain design with cost 10.0: {'ADPT*G_YDR441C*R0_g_YDR441C_or_g_YML022W*G_YML022W*R1_g_YDR441C_or_g_YML022W': np.int64(-1), 'ADNK1*G_YJR105W': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'ATP2tp_H*PPItx*G_YPR128C': np.int64(-1), 'G_YKL188C*G_YPL147W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR012W*R_g_YFR055W_and_g_YGR012W': np.int64(-1)}
+11:34:30 INFO Searching in full search space.
+11:34:34 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:34:35 INFO Strain design with cost 9.0: {'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'PGCD*PSP_L*PSERT*G_YGR208W*G_YOR184W*R_g_YER081W_or_g_YIL074C_and_g_YGR208W_and_g_YOR184W': np.int64(-1), 'SUCOASm*G_YGR244C*G_YOR142W*R_g_YGR244C_and_g_YOR142W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:34:36 INFO Strain design with cost 9.0: {'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'PGCD*PSP_L*PSERT*G_YGR208W*G_YOR184W*R_g_YER081W_or_g_YIL074C_and_g_YGR208W_and_g_YOR184W': np.int64(-1), 'SUCOASm*G_YGR244C*G_YOR142W*R_g_YGR244C_and_g_YOR142W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YER073W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YFL018C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:34:37 INFO Searching in full search space.
+11:34:56 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:34:56 INFO Strain design with cost 7.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'SUCOASm*G_YGR244C*G_YOR142W*R_g_YGR244C_and_g_YOR142W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:34:57 INFO Strain design with cost 7.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'PDHm*G_YBR221C*G_YER178W*G_YGR193C*G_YNL071W*R_g_YBR221C_and_g_YER178W_and_g_YFL018C_and_g_YGR193C_and_g_YNL071W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:34:57 INFO Searching in full search space.
+11:35:02 INFO Minimizing number of interventions in subspace with 39 possible targets.
+11:35:02 INFO Strain design with cost 5.0: {'G_YDR231C*G_YGR062C*G_YHR116W*G_YJL003W*G_YLL018C__45__A*G_YPL132W*R_g_Q0045_and_g_Q0250_and_g_Q0275_and_g_YDL067C_and_g_YDR231C_and_g_YGR062C_and_g_YHR116W_and_g_YJL003W_and_g_YLL018C-A_and_g_YPL132W...': np.int64(-1), 'G_YGL187C*G_YGL191W*G_YHR051W*G_YLR038C*G_YLR395C*G_YMR256C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:35:03 INFO Searching in full search space.
+11:35:33 INFO Minimizing number of interventions in subspace with 45 possible targets.
+11:35:33 INFO Strain design with cost 5.0: {'FDH*G_YOR388C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YNL065W': np.int64(-1)}
+11:35:34 INFO Searching in full search space.
+11:35:38 INFO Minimizing number of interventions in subspace with 53 possible targets.
+11:35:38 INFO Strain design with cost 5.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'UBICRED*G_Q0105*G_YBL045C*G_YDR529C*G_YEL024W*G_YFR033C*G_YGR183C*G_YHR001W__45__A*G_YJL166W*G_YOR065W*G_YPR191W': np.int64(-1), 'PYDXNO*PYDXOR*G_YBR035C*G_YPR127W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:35:39 INFO Searching in full search space.
+11:36:32 INFO Minimizing number of interventions in subspace with 49 possible targets.
+11:36:33 INFO Strain design with cost 7.0: {'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YGL205W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:36:33 INFO Searching in full search space.
+11:37:10 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:37:10 INFO Strain design with cost 6.0: {'G_YGL205W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:11 INFO Strain design with cost 6.0: {'G_YIL160C*G_YKR009C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:11 INFO Strain design with cost 6.0: {'CSp*G_YCR005C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YGL202W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL141W*G_YLL041C': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:12 INFO Searching in full search space.
+11:37:20 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:37:21 INFO Strain design with cost 4.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:37:21 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:37:22 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:37:22 INFO Strain design with cost 6.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'MDHp*G_YDL078C': np.int64(-1), 'G_YJR019C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YGR240C*G_YMR205C*R_g_YGR240C_and_g_YMR205C': np.int64(-1)}
+11:37:23 INFO Searching in full search space.
+11:37:37 INFO Minimizing number of interventions in subspace with 23 possible targets.
+11:37:37 INFO Strain design with cost 6.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'PPCK*G_YKR097W': np.int64(-1), 'G_YKL120W': np.int64(-1), 'G_YKL060C': np.int64(-1), 'G_YLR174W': np.int64(-1)}
+11:37:38 INFO Searching in full search space.
+11:37:43 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:37:44 INFO Strain design with cost 13.0: {'FBP*G_YLR377C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'NADH2_u6m*G_YML120C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YPL061W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YJL045W': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:37:45 INFO Strain design with cost 13.0: {'FBP*G_YLR377C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'NADH2_u6m*G_YML120C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YPL061W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:37:46 INFO Strain design with cost 14.0: {'FBP*G_YLR377C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'NADH2_u6m*G_YML120C': np.int64(-1), 'PYK*G_YAL038W*R0_g_YAL038W_or_g_YOR347C*G_YOR347C*R1_g_YAL038W_or_g_YOR347C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YPL061W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YJL045W': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:37:47 INFO Strain design with cost 14.0: {'FBP*G_YLR377C': np.int64(-1), 'NADH2_u6cm*G_YDL085W*R0_g_YDL085W_or_g_YMR145C*G_YMR145C*R1_g_YDL085W_or_g_YMR145C': np.int64(-1), 'NADH2_u6m*G_YML120C': np.int64(-1), 'PYK*G_YAL038W*R0_g_YAL038W_or_g_YOR347C*G_YOR347C*R1_g_YAL038W_or_g_YOR347C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YPL061W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YDR178W': np.int64(-1), 'G_YLR164W*R_g_YJL045W_and_g_YKL141W_and_g_YLL041C_and_g_YLR164W...': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:37:49 INFO Searching in full search space.
+11:37:55 INFO Minimizing number of interventions in subspace with 49 possible targets.
+11:37:56 INFO Strain design with cost 6.0: {'ICL*G_YER065C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:57 INFO Strain design with cost 6.0: {'ICL*G_YER065C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:57 INFO Strain design with cost 7.0: {'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YIL160C*G_YKR009C': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:58 INFO Strain design with cost 7.0: {'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YIL160C*G_YKR009C': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:37:58 INFO Strain design with cost 9.0: {'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YLR303W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1), 'G_YGR015C': np.int64(-1)}
+11:37:59 INFO Strain design with cost 9.0: {'SUCFUMtm*G_YJR095W': np.int64(-1), 'G_YFR055W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1), 'G_YGR015C': np.int64(-1)}
+11:37:59 INFO Searching in full search space.
+11:38:24 INFO Minimizing number of interventions in subspace with 22 possible targets.
+11:38:25 INFO Strain design with cost 5.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'CSNATm*G_YOR100C': np.int64(-1), 'CATp*G_YDR256C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'G_YKL060C': np.int64(-1)}
+11:38:25 INFO Searching in full search space.
+11:39:03 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:39:04 INFO Strain design with cost 10.0: {'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YKL217W': np.int64(-1)}
+11:39:05 INFO Strain design with cost 10.0: {'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:39:06 INFO Strain design with cost 10.0: {'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:39:07 INFO Strain design with cost 11.0: {'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:39:08 INFO Strain design with cost 11.0: {'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YKL217W': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:39:09 INFO Strain design with cost 11.0: {'FBP*G_YLR377C': np.int64(-1), 'TRPO2*FKYNH*G_YLR231C*G_YDR428C*G_YJR078W*R_g_YDR428C_and_g_YJR078W': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YAL044C*G_YDR019C*G_YMR189W': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YKL217W': np.int64(-1)}
+11:39:10 INFO Strain design with cost 11.0: {'CSNATm*G_YOR100C': np.int64(-1), 'FDH*G_YOR388C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:39:11 INFO Strain design with cost 12.0: {'FBP*G_YLR377C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YCR012W*R_g_YCR012W_and_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YGR192C*R0_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJL052W*R1_g_YGR192C_or_g_YJL052W_or_g_YJR009C*G_YJR009C*R2_g_YGR192C_or_g_YJL052W_or_g_YJR009C': np.int64(-1), 'G_YAL044C*G_YDR019C*G_YMR189W': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YKL217W': np.int64(-1), 'G_YHR137W': np.int64(-1), 'G_YDR111C': np.int64(-1)}
+11:39:12 INFO Searching in full search space.
+11:39:29 INFO Minimizing number of interventions in subspace with 39 possible targets.
+11:39:30 INFO Strain design with cost 7.0: {'ICL*G_YER065C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'G_YKL120W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YER081W*R0_g_YER081W_or_g_YIL074C*G_YIL074C*R1_g_YER081W_or_g_YIL074C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:39:30 INFO Finished solving strain design MILP. 
+11:39:30 INFO 200 solutions to MILP found.
+11:39:30 INFO   Decompressing.
+11:39:30 INFO   Preparing (reaction-)phenotype prediction of gene intervention strategies.
+11:41:18 INFO 3233 solutions found.
+
+aerobic: found 3233 solutions.
+Saved: results_xi_only/validation_aerobic.pkl
+============================================================
+XI-ONLY RUN — ANAEROBIC
+============================================================
+anaerobic model — status: optimal, growth: 10.6661
+KI candidates: ['XYLI1']
+GNDA in model: False
+11:41:20 INFO Preparing strain design computation.
+11:41:20 INFO   Using random seed 14660
+11:41:20 INFO   Using gurobi for solving LPs during preprocessing.
+11:41:22 INFO Compressing Network (4131 reactions).
+11:41:22 INFO   Removing blocked reactions.
+11:41:22 INFO   Converting coefficients to rationals.
+11:41:22 INFO   Compression 1: Lumping parallel reactions.
+11:41:34 INFO   Compression 1: Lumping coupled reactions.
+11:41:55 INFO   Reduced to 2171 reactions.
+11:41:55 INFO   Compression 2: Lumping parallel reactions.
+11:41:57 INFO   Compression complete (1 cycles).
+11:41:57 INFO   Compressed to 2171 reactions.
+11:41:57 INFO   FVA to identify blocked reactions and irreversibilities.
+11:42:13 INFO   FVA(s) to identify essential reactions.
+11:42:26 INFO Preprocessing GPR rules (1162 genes, 1681 gpr rules).
+11:42:26 INFO   Simplified to 448 genes and 1247 gpr rules.
+11:42:26 INFO   Extending metabolic network with gpr associations.
+11:42:26 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_g_YPL271W_and_g_YPR020W,
+generated from reaction or metabolite:
+ AND combination
+was therefore trimmed to:
+ g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_g_YPL271W_and_g_YPR0.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:42:26 WARNING  GPR rule integration automatically generates new reactions and metabolites.
+One of the generated reaction names is beyond or close to the limit of 255 characters
+permitted by GLPK and Gurobi. The name of the newly generated reaction or metabolite: 
+ R_g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_2af626cee515fac5a90b,
+generated from reaction or metabolite:
+ AND combination
+was therefore trimmed to:
+ R_g_Q0080_and_g_Q0085_and_g_Q0130_and_g_YBL099W_and_g_YBR039W_and_g_YDL004W_and_g_YDR298C_and_g_YDR322C-A_and_g_YDR377W_and_g_YJR121W_and_g_YKL016C_and_g_YLR295C_and_g_YML081C-A_and_g_YOL077W-A_and_g_YPL078C_and_2af626cee515fac5a9.
+This trimming is usually safe, no guarantee is given. To avoid this message,
+use the CPLEX solver or consider simplifying GPR rules or gene names in your model.
+11:42:26 INFO Compressing after GPR extension (3325 reactions).
+11:42:26 INFO   Removing blocked reactions.
+11:42:27 INFO   Converting coefficients to rationals.
+11:42:27 INFO   Compression 1: Lumping parallel reactions.
+11:42:28 INFO   Reduced to 2820 reactions.
+11:42:31 INFO   Compression 1: Lumping coupled reactions.
+11:42:43 INFO   Reduced to 2368 reactions.
+11:42:43 INFO   Compression 2: Lumping parallel reactions.
+11:42:43 INFO   Reduced to 2308 reactions.
+11:42:45 INFO   Compression 2: Lumping coupled reactions.
+11:42:52 INFO   Reduced to 2278 reactions.
+11:42:52 INFO   Compression 3: Lumping parallel reactions.
+11:42:53 INFO   Reduced to 2277 reactions.
+11:42:54 INFO   Compression 3: Lumping coupled reactions.
+11:43:01 INFO   Compression 4: Lumping parallel reactions.
+11:43:03 INFO   Compression complete (3 cycles).
+11:43:03 INFO   FVA(s) in compressed model to identify essential reactions.
+11:43:18 INFO Finished preprocessing:
+11:43:18 INFO   Model size: 2277 reactions, 859 metabolites
+11:43:18 INFO   283 targetable reactions
+11:43:18 WARNING Removing reaction bounds >= 1000.
+11:43:18 INFO Constructing strain design MILP for solver: gurobi.
+11:45:15 INFO   Bounding MILP.
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+Set parameter Username
+Set parameter LicenseID to value 2877269
+Academic license - for non-commercial use only - expires 2027-10-22
+11:48:01 INFO   Trimmed z-variables: 2277 -> 283 (1994 non-knockable removed)
+11:48:01 INFO Finding (also non-optimal) strain designs ...
+11:48:01 INFO Searching in full search space (seed 1/5: 23347).
+11:48:01 INFO Backend seed set to 23347
+11:48:01 INFO Searching in full search space.
+11:48:04 INFO Minimizing number of interventions in subspace with 14 possible targets.
+11:48:04 INFO Strain design with cost 2.0: {'G_YJL121C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:48:04 INFO Searching in full search space.
+11:48:06 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:48:06 INFO Strain design with cost 4.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'C24STRer*ERGTETROLter*NADPtru*NADPHtru*EX_ergtetrol_e*ERGTETROLt*G_YGL012W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:48:07 INFO Strain design with cost 3.0: {'C24STRer*ERGTETROLter*NADPtru*NADPHtru*EX_ergtetrol_e*ERGTETROLt*G_YGL012W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1)}
+11:48:07 INFO Searching in full search space.
+11:48:09 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:48:09 INFO Strain design with cost 3.0: {'C24STRer*ERGTETROLter*NADPtru*NADPHtru*EX_ergtetrol_e*ERGTETROLt*G_YGL012W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'G_YBR196C': np.int64(-1)}
+11:48:09 INFO Searching in full search space.
+11:48:11 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:48:11 INFO Strain design with cost 3.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:48:12 INFO Strain design with cost 2.0: {'G_YBR196C': np.int64(-1), 'G_YJL121C': np.int64(-1)}
+11:48:12 INFO Searching in full search space.
+11:48:23 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:48:24 INFO Strain design with cost 4.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1)}
+11:48:24 INFO Strain design with cost 3.0: {'PGL*G6PDH2r*GND*G_YNL241C*R_g_YGR248W_or_g_YHR163W_and_g_YGR256W_or_g_YHR183W_and_g_YNL241C*G_YGR248W*R0_g_YGR248W_or_g_YHR163W*G_YHR163W*R1_g_YGR248W_or_g_YHR163W...': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1)}
+11:48:24 INFO Searching in full search space.
+11:48:30 INFO Minimizing number of interventions in subspace with 17 possible targets.
+11:48:30 INFO Strain design with cost 4.0: {'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1)}
+11:48:31 INFO Searching in full search space.
+11:48:43 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:48:44 INFO Strain design with cost 5.0: {'G_YOR126C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:45 INFO Strain design with cost 7.0: {'FUMREDFMN*G_YLR011W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:46 INFO Strain design with cost 7.0: {'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YOR126C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:47 INFO Strain design with cost 7.0: {'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:48 INFO Strain design with cost 7.0: {'G_YOR126C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:49 INFO Strain design with cost 8.0: {'XYLI1': np.int64(1), 'G_YOR126C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDL022W*R0_g_YDL022W_or_g_YOL059W': np.int64(-1), 'G_YOL059W': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:48:51 INFO Searching in full search space.
+11:49:02 INFO Minimizing number of interventions in subspace with 42 possible targets.
+11:49:02 INFO Strain design with cost 4.0: {'r_4700*r_4708*G_YIL166C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1)}
+11:49:03 INFO Strain design with cost 6.0: {'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1), 'G_YBR145W': np.int64(-1), 'G_YOL086C': np.int64(-1)}
+11:49:03 INFO Searching in full search space.
+11:53:18 INFO Minimizing number of interventions in subspace with 10 possible targets.
+11:53:19 INFO Strain design with cost 8.0: {'PPA*G_YBR011C': np.int64(-1), 'SLFAT*G_YCL050C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+11:53:19 INFO Searching in full search space.
+11:53:40 INFO Minimizing number of interventions in subspace with 51 possible targets.
+11:53:40 INFO Strain design with cost 4.0: {'C24STRer*ERGTETROLter*NADPtru*NADPHtru*EX_ergtetrol_e*ERGTETROLt*G_YGL012W': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:53:41 INFO Searching in full search space.
+11:53:57 INFO Minimizing number of interventions in subspace with 46 possible targets.
+11:53:58 INFO Strain design with cost 5.0: {'G_YBR196C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+11:53:58 INFO Searching in full search space.
+11:54:35 INFO Minimizing number of interventions in subspace with 50 possible targets.
+11:54:36 INFO Strain design with cost 8.0: {'FBP*G_YLR377C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER015W': np.int64(-1), 'G_YDL022W*R0_g_YDL022W_or_g_YOL059W': np.int64(-1), 'G_YOL059W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:54:37 INFO Searching in full search space.
+11:54:52 INFO Minimizing number of interventions in subspace with 48 possible targets.
+11:54:53 INFO Strain design with cost 8.0: {'ACPSm*PAPtm*G_YPL148C*G_YPR011C*R_g_YPL148C_and_g_YPR011C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YDL022W*R0_g_YDL022W_or_g_YOL059W': np.int64(-1), 'G_YOL059W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+11:54:54 INFO Searching in full search space.
+12:18:01 INFO Searching in full search space (seed 2/5: 10995).
+12:18:01 INFO Backend seed set to 10995
+12:18:01 INFO Searching in full search space.
+12:21:48 INFO Minimizing number of interventions in subspace with 36 possible targets.
+12:21:49 INFO Strain design with cost 6.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:21:49 INFO Strain design with cost 5.0: {'ICDHxm*G_YNL037C*G_YOR136W*R_g_YNL037C_and_g_YOR136W': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:21:50 INFO Searching in full search space.
+12:22:07 INFO Minimizing number of interventions in subspace with 44 possible targets.
+12:22:07 INFO Strain design with cost 5.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:22:08 INFO Searching in full search space.
+12:22:19 INFO Minimizing number of interventions in subspace with 49 possible targets.
+12:22:20 INFO Strain design with cost 5.0: {'C24STRer*ERGTETROLter*NADPtru*NADPHtru*EX_ergtetrol_e*ERGTETROLt*G_YGL012W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YBR145W': np.int64(-1), 'G_YOL086C': np.int64(-1)}
+12:22:21 INFO Searching in full search space.
+12:31:11 INFO Minimizing number of interventions in subspace with 47 possible targets.
+12:31:12 INFO Strain design with cost 6.0: {'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YBR145W': np.int64(-1), 'G_YOL086C': np.int64(-1)}
+12:31:12 INFO Searching in full search space.
+12:31:40 INFO Minimizing number of interventions in subspace with 40 possible targets.
+12:31:41 INFO Strain design with cost 8.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'D_LACtm*D_LACt2m*PYRt2m*G_YGL080W*G_YGR243W*R_g_YGL080W_and_g_YGR243W*R0_g_YGL080W_and_g_YGR243W_or_g_YGL080W_and_g_YHR162W*G_YHR162W*R_g_YGL080W_and_g_YHR162W*R1_g_YGL080W_and_g_YGR243W_or_g_YGL080W_and_g_YHR162W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:31:41 INFO Strain design with cost 10.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:31:42 INFO Searching in full search space.
+12:36:23 INFO Minimizing number of interventions in subspace with 36 possible targets.
+12:36:24 INFO Strain design with cost 15.0: {'ABTA*GLUDC*SSALy*G_YBR006W*G_YGR019W*G_YMR250W*R_g_YBR006W_and_g_YGR019W_and_g_YMR250W': np.int64(-1), 'AMPDA*G_YML035C': np.int64(-1), 'ALPHNH*ARGN*UREASE*G_YBR208C*G_YPL111W*R_g_YBR208C_and_g_YPL111W': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YPL061W': np.int64(-1), 'G_YNL141W': np.int64(-1), 'G_YER073W': np.int64(-1), 'G_YER005W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YMR110C': np.int64(-1), 'G_YMR170C': np.int64(-1), 'G_YGR015C': np.int64(-1)}
+12:36:24 INFO Strain design with cost 15.0: {'AMPDA*G_YML035C': np.int64(-1), 'ALPHNH*ARGN*UREASE*G_YBR208C*G_YPL111W*R_g_YBR208C_and_g_YPL111W': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YPL061W': np.int64(-1), 'G_YNL141W': np.int64(-1), 'G_YER073W': np.int64(-1), 'G_YER005W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YMR110C': np.int64(-1), 'G_YMR170C': np.int64(-1), 'G_YGR015C': np.int64(-1)}
+12:36:25 INFO Strain design with cost 16.0: {'AMPDA*G_YML035C': np.int64(-1), 'ALPHNH*ARGN*UREASE*G_YBR208C*G_YPL111W*R_g_YBR208C_and_g_YPL111W': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'MALS*G_YIR031C*R0_g_YIR031C_or_g_YNL117W*G_YNL117W*R1_g_YIR031C_or_g_YNL117W': np.int64(-1), 'G_YOR374W': np.int64(-1), 'G_YPL061W': np.int64(-1), 'G_YNL141W': np.int64(-1), 'G_YER073W': np.int64(-1), 'G_YER005W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YMR110C': np.int64(-1), 'G_YMR170C': np.int64(-1), 'G_YGR015C': np.int64(-1)}
+12:36:26 INFO Searching in full search space.
+12:38:56 INFO Minimizing number of interventions in subspace with 47 possible targets.
+12:38:56 INFO Strain design with cost 9.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:38:57 INFO Strain design with cost 9.0: {'CYSTS*G_YGR155W': np.int64(-1), 'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:38:58 INFO Strain design with cost 9.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:38:58 INFO Strain design with cost 9.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YEL047C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:38:59 INFO Strain design with cost 10.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:39:00 INFO Strain design with cost 10.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:39:01 INFO Strain design with cost 10.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR196C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:39:01 INFO Searching in full search space.
+12:45:44 INFO Minimizing number of interventions in subspace with 50 possible targets.
+12:45:44 INFO Strain design with cost 13.0: {'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YDR508C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+12:45:45 INFO Strain design with cost 15.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'FUMREDFMN*G_YLR011W': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+12:45:46 INFO Strain design with cost 15.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+12:45:47 INFO Strain design with cost 14.0: {'FBP*G_YLR377C': np.int64(-1), 'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+12:45:47 INFO Strain design with cost 14.0: {'FBP*G_YLR377C': np.int64(-1), 'ALATA_Lm*ALAtmi*G_YLR089C': np.int64(-1), 'FUMREDFMN*G_YLR011W': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+12:45:48 INFO Searching in full search space.
+12:48:01 INFO Searching in full search space (seed 3/5: 3226).
+12:48:01 INFO Backend seed set to 3226
+12:48:01 INFO Searching in full search space.
+12:53:23 INFO Minimizing number of interventions in subspace with 19 possible targets.
+12:53:24 INFO Strain design with cost 8.0: {'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YLR027C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+12:53:25 INFO Searching in full search space.
+12:53:28 INFO Minimizing number of interventions in subspace with 46 possible targets.
+12:53:28 INFO Strain design with cost 5.0: {'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YKL029C': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:53:29 INFO Strain design with cost 10.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:53:30 INFO Strain design with cost 9.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'PPAm*G_YMR267W': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YLR174W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+12:53:30 INFO Searching in full search space.
+12:58:25 INFO Minimizing number of interventions in subspace with 47 possible targets.
+12:58:25 INFO Strain design with cost 10.0: {'GLYOX*LGTHL*G_YDR272W*G_YML004C*R_g_YDR272W_and_g_YML004C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YDR533C*R0_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W*G_YMR322C*R1_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W*G_YOR391C*R2_g_YDR533C_or_g_YMR322C_or_g_YOR391C_or_g_YPL280W...': np.int64(-1)}
+12:58:26 INFO Searching in full search space.
+12:58:31 INFO Minimizing number of interventions in subspace with 47 possible targets.
+12:58:31 INFO Strain design with cost 10.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'ICL*G_YER065C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL217W': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YNL065W': np.int64(-1)}
+12:58:32 INFO Strain design with cost 9.0: {'ICL*G_YER065C': np.int64(-1), 'ACtr*EX_ac_e*G_YCR010C': np.int64(-1), 'G_YER015W': np.int64(-1), 'G_YPL262W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YKL217W': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YNL065W': np.int64(-1)}
+12:58:33 INFO Searching in full search space.
+13:06:49 INFO Minimizing number of interventions in subspace with 44 possible targets.
+13:06:50 INFO Strain design with cost 8.0: {'PPA*G_YBR011C': np.int64(-1), 'SLFAT*G_YCL050C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YBR263W*R_g_YBR263W_and_g_YDR508C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+13:06:50 INFO Strain design with cost 9.0: {'ALCD2irm*G_YGL256W*R0_g_YGL256W_or_g_YMR083W*G_YMR083W*R1_g_YGL256W_or_g_YMR083W': np.int64(-1), 'PPA*G_YBR011C': np.int64(-1), 'SLFAT*G_YCL050C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YIL013C*R0_g_YIL013C_or_g_YOR011W*G_YOR011W*R1_g_YIL013C_or_g_YOR011W': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+13:06:51 INFO Searching in full search space.
+13:15:39 INFO Minimizing number of interventions in subspace with 50 possible targets.
+13:15:39 INFO Strain design with cost 6.0: {'G_YBR291C': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YMR241W': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+13:15:40 INFO Searching in full search space.
+13:18:01 INFO Searching in full search space (seed 4/5: 41533).
+13:18:01 INFO Backend seed set to 41533
+13:18:01 INFO Searching in full search space.
+13:19:48 INFO Minimizing number of interventions in subspace with 47 possible targets.
+13:19:49 INFO Strain design with cost 8.0: {'ACPSm*PAPtm*G_YPL148C*G_YPR011C*R_g_YPL148C_and_g_YPR011C': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+13:19:53 INFO Strain design with cost 9.0: {'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+13:19:57 INFO Strain design with cost 9.0: {'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBR291C': np.int64(-1), 'G_YBL015W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+13:20:10 INFO Strain design with cost 12.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'D_LACtm*D_LACt2m*PYRt2m*G_YGL080W*G_YGR243W*R_g_YGL080W_and_g_YGR243W*R0_g_YGL080W_and_g_YGR243W_or_g_YGL080W_and_g_YHR162W*G_YHR162W*R_g_YGL080W_and_g_YHR162W*R1_g_YGL080W_and_g_YGR243W_or_g_YGL080W_and_g_YHR162W': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1)}
+13:20:16 INFO Strain design with cost 12.0: {'ATPS3m*G_Q0080*G_Q0085*G_Q0130*G_YBL099W*G_YBR039W*G_YDL004W*G_YDR298C*G_YDR322C__45__A*G_YDR377W*G_YJR121W*G_YKL016C*G_YLR295C*G_YML081C__45__A*G_YOL077W__45__A*G_YPL078C*G_YPL271W*G_YPR020W...': np.int64(-1), 'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YBL015W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YBL030C*R0_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YBR085W*R1_g_YBL030C_or_g_YBR085W_or_g_YMR056C*G_YMR056C*R2_g_YBL030C_or_g_YBR085W_or_g_YMR056C': np.int64(-1)}
+13:20:26 INFO Searching in full search space.
+13:21:25 INFO Minimizing number of interventions in subspace with 37 possible targets.
+13:21:26 INFO Strain design with cost 7.0: {'P5CDm*PROD2m*PROtm*G_YLR142W*R_g_YHR037W_and_g_YLR142W': np.int64(-1), 'G_YBR291C': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR304C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+13:21:26 INFO Strain design with cost 6.0: {'G_YBR291C': np.int64(-1), 'G_YOR126C': np.int64(-1), 'G_YLR304C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+13:21:27 INFO Searching in full search space.
+13:22:09 INFO Minimizing number of interventions in subspace with 35 possible targets.
+13:22:09 INFO Strain design with cost 8.0: {'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'H2Otp*G_YJR019C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+13:22:10 INFO Searching in full search space.
+13:22:44 INFO Minimizing number of interventions in subspace with 29 possible targets.
+13:22:45 INFO Strain design with cost 13.0: {'FBP*G_YLR377C': np.int64(-1), 'THRA*G_YEL046C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+13:22:45 INFO Searching in full search space.
+13:29:44 INFO Minimizing number of interventions in subspace with 47 possible targets.
+13:29:45 INFO Strain design with cost 8.0: {'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YOR126C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YDR050C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+13:29:45 INFO Searching in full search space.
+13:43:39 INFO Minimizing number of interventions in subspace with 15 possible targets.
+13:43:39 INFO Strain design with cost 8.0: {'FBP*G_YLR377C': np.int64(-1), 'GLYCt*G_YFL054C*R0_g_YFL054C_or_g_YLL043W*G_YLL043W*R1_g_YFL054C_or_g_YLL043W': np.int64(-1), 'XYLI1': np.int64(1), 'G_YER015W': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1)}
+13:43:40 INFO Searching in full search space.
+13:48:01 INFO Searching in full search space (seed 5/5: 55378).
+13:48:01 INFO Backend seed set to 55378
+13:48:01 INFO Searching in full search space.
+13:51:45 INFO Minimizing number of interventions in subspace with 34 possible targets.
+13:51:45 INFO Strain design with cost 8.0: {'GLUDy*G_YAL062W*R0_g_YAL062W_or_g_YOR375C*G_YOR375C*R1_g_YAL062W_or_g_YOR375C': np.int64(-1), 'r_4700*r_4708*G_YIL166C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YLR027C': np.int64(-1), 'G_YBR196C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1)}
+13:51:46 INFO Searching in full search space.
+14:06:11 INFO Minimizing number of interventions in subspace with 30 possible targets.
+14:06:12 INFO Strain design with cost 7.0: {'FBP*G_YLR377C': np.int64(-1), 'XYLI1': np.int64(1), 'G_YJL121C': np.int64(-1), 'G_YGR043C*R0_g_YGR043C_or_g_YLR354C*G_YLR354C*R1_g_YGR043C_or_g_YLR354C': np.int64(-1), 'G_YBR145W': np.int64(-1), 'G_YOL086C': np.int64(-1)}
+14:06:12 INFO Searching in full search space.
+14:17:14 INFO Minimizing number of interventions in subspace with 52 possible targets.
+14:17:15 INFO Strain design with cost 12.0: {'NAabcO*G_YDR038C*R0_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR039C*R1_g_YDR038C_or_g_YDR039C_or_g_YDR040C*G_YDR040C*R2_g_YDR038C_or_g_YDR039C_or_g_YDR040C': np.int64(-1), 'G_YPL061W': np.int64(-1), 'G_YLR027C': np.int64(-1), 'G_YER005W': np.int64(-1), 'G_YCR024C__45__A*G_YEL017C__45__A*G_YGL008C*R_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C*R1_g_YCR024C-A_and_g_YEL017C-A_and_g_YGL008C_or_g_YCR024C-A_and_g_YEL017C-A_and_g_YPL036W_or_g_YER005W...': np.int64(-1), 'G_YJL121C': np.int64(-1), 'G_YLL052C': np.int64(-1), 'G_YPR192W': np.int64(-1), 'G_YDR452W': np.int64(-1), 'G_YHR201C*R1_g_YDR452W_or_g_YHR201C': np.int64(-1)}
+14:17:17 INFO Searching in full search space.
+14:18:01 INFO Time limit reached.
+14:18:02 INFO   Decompressing.
+14:18:02 INFO   Preparing (reaction-)phenotype prediction of gene intervention strategies.
+14:18:07 INFO 164 solutions found.
+
+anaerobic: found 164 solutions.
+Saved: results_xi_only/validation_anaerobic.pkl
+
+XI-only runs complete.

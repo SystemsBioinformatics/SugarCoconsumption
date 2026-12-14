@@ -1,0 +1,10 @@
+source,condition,genotype,mu_h-1,q_glucose_mmol_gDW_h,q_xylose_mmol_gDW_h,xyl_glc_ratio,glc_percent,xyl_percent,notes
+Measured (Papapetridis 2018),aerobic,IMS0629 (pgi1D rpe1D XI; evolved),0.18,1.54,2.52,1.64,37.9,62.1,Table 2; glucose SD 0.07; xylose SD 0.00; ratio 1.64 +/- 0.00 mol/mol
+Model (Papapetridis 2018),aerobic,IMS0629,0.18,,,1.4,,,Paper's own model prediction; uptake rates not reported
+This work,aerobic,PGI RPE ATPS3m,0.18,3.604,6.444,1.79,35.9,64.1,Minimum uptake; closest ratio match to measurement
+This work,aerobic,PGI RPE ATPtm,0.18,3.745,6.725,1.80,35.8,64.2,Minimum uptake
+This work,aerobic,PGI RPE UBICRED,0.18,7.546,14.328,1.90,34.5,65.5,Minimum uptake
+This work,aerobic,PGI RPE FERCOXOXI,0.18,22.922,44.247,1.93,34.1,65.9,Minimum uptake
+This work,aerobic,PGI RPE TPI (order glc->xyl),0.18,1.090,1.416,1.30,43.5,56.5,Order-dependent; see next row
+This work,aerobic,PGI RPE TPI (order xyl->glc),0.18,2.756,0.140,0.05,95.2,4.8,Worst case; balance_score_min = 0.049
+This work,anaerobic,PGI RPE,0.18,21.572,42.173,1.95,33.8,66.2,Exact match to paper deletion pair; 2 KOs; no KI
